@@ -1,0 +1,29 @@
+@mixin pink_button
+{
+    //glass style
+        background-color: rgba(216, 112, 147, 0.25);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 127, 169, 0.3);
+}
+
+@mixin button_scaleplus
+{
+    transition: transform 0.3 ease;
+
+    &:hover
+    {
+        transform: scale(1.1);
+        z-index: 1;
+    }
+}
+
+@mixin button_click_broke
+{
+    transition: transform 0.3 ease;
+
+    &:active
+    {
+        opacity: 0;
+    }
+}
+
