@@ -1,10 +1,10 @@
 @use "mixins";
-@use "animations";
+@use "animations_for_fragments";
 @use "fragments";
 
 body, html
 {
-    background-color: rgb(0, 0, 0);
+    background-color: rgb(192, 192, 192);
     margin: 0;
     padding: 0;
     min-height: 100vh;
@@ -36,7 +36,7 @@ body, html
         cursor: pointer;
         @include mixins.pink_button;
         @include mixins.button_scaleplus;
-        @include mixins.button_click_broke;
+        // @include mixins.button_click_broke;
 
         .user_icon
         {
@@ -67,14 +67,14 @@ body, html
             color: white;
             @include mixins.pink_button;
             @include mixins.button_scaleplus;
-            @include mixins.button_click_broke;
+            // @include mixins.button_click_broke;
 
         }
 
         .center
         {
             border-right: none;
-            border-left: none;
+            border-left: 30px;
         }
 
         .home
@@ -105,7 +105,7 @@ body, html
         cursor: pointer;
         @include mixins.pink_button;
         @include mixins.button_scaleplus;
-        @include mixins.button_click_broke;
+        // @include mixins.button_click_broke;
 
         .search_icon
         {
@@ -119,6 +119,7 @@ body, html
 
 .fragments-container
 {
+    z-index: -1;
     height: 50px;
     width: 100%;
     position: fixed;
@@ -128,7 +129,6 @@ body, html
     justify-content: space-between;
     flex-direction: row;
     box-sizing: border-box;
-    background-color: rgba(212, 6, 6, 0.2);
 
     .fragments-for-user
     {
@@ -137,40 +137,52 @@ body, html
         width: 50px;
         // border-radius: 50%;
         box-sizing: border-box;
-        background-color: rgba(212, 6, 6, 0.2);
 
     }
 
     .fragments-for-options
     {
+        position: relative;
         height: 50px;
         width: 60%;
         // border-radius: 100px;
         box-sizing: border-box;
         display: grid;
         grid-template-columns: repeat(4, 1fr);
-        background-color: rgba(212, 6, 6, 0.2);
+
+        .option{
+            position: relative;
+        }
+
     }
 
     .fragments-for-search
     {
+        position: relative;
         height: 100%;
         width: 50px;
         margin-left: 20px;
         // border-radius: 50%;
         box-sizing: border-box;
-        background-color: rgba(212, 6, 6, 0.2);
     }
 }
 
 .content
 {
-    background-color: grey;
+    background-color: rgb(212, 0, 0);
     height: 1000px;
     margin-top: 100px;
+    display: flex;
 
-    .figure
+
+    .coin-3d
     {
+        z-index: 1;
+        position: absolute;
+        height: 400px;
+        width: 350px;
+        right: 0;
+        top: 600px;
         background-color: transparent;
     }
 }

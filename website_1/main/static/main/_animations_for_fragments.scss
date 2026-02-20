@@ -1,0 +1,257 @@
+@keyframes frag1
+{
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 1;
+        transform: translate( -15px, -15px) rotate(-360deg);
+    }
+}
+@keyframes frag2
+{
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 1;
+        transform: translate( 0, -20px);
+    }
+}
+@keyframes frag3
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate( 12px, -12px) rotate(60deg);
+    }
+}
+@keyframes frag4
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate( -15px, 0) rotate(-50deg);
+    }
+}
+
+@keyframes frag5
+{
+    0%{
+        opacity: 1;
+    }
+    50%{
+        transform:  rotate(-10deg);
+    }
+    to{
+        opacity: 1;
+        transform:  rotate(40deg);
+    }
+}
+
+
+@keyframes frag6
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate( 15px, 0) rotate(50deg);
+    }
+}
+@keyframes frag7
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate( -9px, 11px) rotate(290deg);
+    }
+}
+@keyframes frag8
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(10px, 11px) rotate(335deg);
+    }
+}
+
+//ANY BUTTON ANIMATION BOKE
+
+@keyframes any_frag1
+{
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 1;
+        transform: translate(-15px, -15px) rotate(-10deg);
+    }
+}
+@keyframes any_frag2
+{
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 1;
+        transform: translate(-5px, -20px) rotate(-10deg);
+    }
+}
+@keyframes any_frag3
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(3px, -20px) rotate(20deg);
+    }
+}
+@keyframes any_frag4
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(7px, -20px) rotate(15deg);
+    }
+}
+
+@keyframes any_frag5
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(10px, -10px);
+    }
+}
+
+
+@keyframes any_frag6
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(-20px, 0px) rotate(-10deg);
+    }
+}
+@keyframes any_frag7
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(-10px, 13px) rotate(-50deg);
+    }
+}
+@keyframes any_frag8
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(0px, 25px);
+    }
+}
+@keyframes any_frag9
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(0px, 20px);
+    }
+}
+@keyframes any_frag10
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(3px, 25px) rotate(-10deg);
+    }
+}
+@keyframes any_frag11
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(13px, 13px) rotate(-20deg);
+    }
+}
+@keyframes any_frag12
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(20px, -5px) rotate(-10deg);
+    }
+}
+@keyframes any_frag13
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(7px, 0px) rotate(-15deg);
+    }
+}
+@keyframes any_frag14
+{
+    0%{
+        opacity: 1;
+    }
+    50%{
+        opacity: 1;
+        transform: rotate(-10deg);
+    }
+    100%{
+        opacity: 1;
+        transform: rotate(20deg);
+    }
+}
+@keyframes any_frag15
+{
+    0%{
+        opacity: 1;
+    }
+    to{
+        opacity: 1;
+        transform: translate(-10px, 0px) rotate(15deg);
+    }
+}
+
+
+@keyframes user-minus
+{
+    0%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
